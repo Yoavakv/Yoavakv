@@ -1,5 +1,5 @@
 
-# Hi, I'm Yoav Akirav 👋
+# Hi, I'm Yoav 👋
 
 ### Final-Year B.Sc. Student in Data Science & AI | Machine Learning | Data Analytics | Business Intelligence
 
